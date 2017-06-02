@@ -1,1 +1,3 @@
-### PROPOSTA
+### Proposta
+
+O framework proposto tem como finalidade facilitar a utilização de algumas propriedades muito comuns para UIKit. Assim destacam-se, as cores para navigation controller, status bar, textos, manipulação de teclados para textField, e a possibilidade de utilizar UIColor a partir de códigos Hexadecimais. 
