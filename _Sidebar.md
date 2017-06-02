@@ -3,7 +3,7 @@
 ----
 ****
 
-* [Framework](https://github.com/GeolocalizatedNotification/FirstFramework/Framework)
+* [Framework](https://github.com/GeolocalizatedNotification/FirstFramework/wiki/Framework)
 
 * [Métodos]()
 
