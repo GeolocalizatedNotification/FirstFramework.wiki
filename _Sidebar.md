@@ -8,4 +8,6 @@
 * [Métodos]()
 
 * [Exemplos]()
+
+* [License]()
 ----
