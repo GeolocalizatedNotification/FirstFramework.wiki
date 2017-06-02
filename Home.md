@@ -1,4 +1,12 @@
 
-# Equipe 
+### Proposta
 
-* [Miguel Pimentel](https://github.com/miguelpimentel)
+O framework proposto tem como finalidade facilitar a utilização de algumas propriedades muito comuns para UIKit, tais como estar cores para navegar, status bar, textos, manipulação de teclados para textField, e a possibilidade de utilizar UIColor a partir de códigos Hexadecimais.
+
+### Equipe
+
+
+| Nome              | GitHub                                               |
+|-------------------|------------------------------------------------------|
+| Ítalo Sjobom      | [italo-sjobom](https://github.com/italo-sjobom)      |
+| Miguel Pimentel   | [Miguel Pimente](https://github.com/miguelpimentel)  |
