@@ -9,4 +9,4 @@ O framework proposto tem como finalidade facilitar a utilização de algumas pro
 | Nome              | GitHub                                               |
 |-------------------|------------------------------------------------------|
 | Ítalo Sjobom      | [italo-sjobom](https://github.com/italo-sjobom)      |
-| Miguel Pimentel   | [Miguel Pimentel](https://github.com/miguelpimentel)  |
+| Miguel Pimentel   | [miguelpimentel](https://github.com/miguelpimentel)  |
