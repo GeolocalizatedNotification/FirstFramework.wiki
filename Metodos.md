@@ -26,7 +26,7 @@ Exemplo:
     setStatusBarTextColorToBlack()
     setStatusBarTextColorToWhite()
 
-## Configurar Navigation Controller
+## Navbar
 
 
 ### Configurar a cor de plano de fundo, ícone e cor de texto
@@ -38,6 +38,8 @@ Exemplo:
    
     let textColor = UIColor.black
     let iconColor = UIColor.cyan
+    
+
     let navigationControllerColor = UIColor.gray
 
     navigationControllerProperties(color: navigationControllerColor, textColor: textColor, iconColor: iconColor)
@@ -63,6 +65,57 @@ Exemplo
     let textColor = UIColor.black
     textColorToNavbar(color: textColor)
 
-### Configurar apenas os ícones da Navbar
+### Configurar apenas a cor dos ícones da Navbar
 
 Método: iconColorToNavbar(color: UIColor)
+
+Exemplo: 
+
+    let iconColor = UIColor.cyan
+    iconColorToNavbar(color: iconColor)
+
+### Configurar opcão de esconder a Navbar
+
+Método: hideNavigationBar(navigationController: UINavigationController)
+
+Exemplo
+
+    let navigationControl = UINavigationController()
+
+    hideNavigationController(navigationController: navigationController)
+
+## View
+
+### Configurar a cor de uma view
+
+Método: changeViewBackgroundColor(view: UIView, color: UIColor)
+
+Exemplo: 
+
+    let color = UIColor.cyan
+    changeViewBackgroundColor(view: UIView, color: color)
+
+## Teclado
+
+### Possibilitar a opção de o teclado desaparecer quando tocado fora dele
+
+Método: hideKeyboardWhenTappedAround()
+
+Exemplo: 
+
+    hideKeyboardWhenTappedAround()
+
+### Possibilitar a instanciação de UIColor a partir de código dexadecimais
+
+## Cor
+
+Método: UIColor(rgb: Int)
+
+Exemplo
+
+    UIColor(0x56c8d8)
+
+    //Intancia a cor #56c8d8 
+
+
+
