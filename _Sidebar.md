@@ -5,9 +5,6 @@
 
 * [Framework](https://github.com/GeolocalizatedNotification/FirstFramework/wiki/Framework)
 
-* [Métodos]()
+* [Métodos e Exemplos]()
 
-* [Exemplos]()
-
-* [License]()
 ----
